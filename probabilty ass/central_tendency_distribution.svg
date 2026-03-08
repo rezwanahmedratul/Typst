@@ -1,0 +1,56 @@
+<svg width="600" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="600" height="300" fill="#ffffff"/>
+  
+  <!-- Grid lines -->
+  <line x1="50" y1="250" x2="550" y2="250" stroke="#cccccc" stroke-width="1"/>
+  <line x1="50" y1="200" x2="550" y2="200" stroke="#eeeeee" stroke-width="0.5"/>
+  <line x1="50" y1="150" x2="550" y2="150" stroke="#eeeeee" stroke-width="0.5"/>
+  <line x1="50" y1="100" x2="550" y2="100" stroke="#eeeeee" stroke-width="0.5"/>
+  <line x1="50" y1="50" x2="550" y2="50" stroke="#eeeeee" stroke-width="0.5"/>
+  
+  <!-- Normal distribution curve (slightly right-skewed) -->
+  <path d="M 50 250 Q 100 245, 150 200 T 200 120 T 250 60 T 300 50 T 350 70 T 400 130 T 450 200 T 500 240 T 550 250" 
+        fill="none" stroke="#3498db" stroke-width="3"/>
+  
+  <!-- Fill under curve -->
+  <path d="M 50 250 Q 100 245, 150 200 T 200 120 T 250 60 T 300 50 T 350 70 T 400 130 T 450 200 T 500 240 T 550 250 L 550 250 L 50 250 Z" 
+        fill="#3498db" opacity="0.2"/>
+  
+  <!-- Mode line (peak) -->
+  <line x1="300" y1="50" x2="300" y2="250" stroke="#e74c3c" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="300" y="35" text-anchor="middle" fill="#e74c3c" font-family="Arial" font-size="14" font-weight="bold">Mode</text>
+  
+  <!-- Median line -->
+  <line x1="320" y1="60" x2="320" y2="250" stroke="#27ae60" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="320" y="20" text-anchor="middle" fill="#27ae60" font-family="Arial" font-size="14" font-weight="bold">Median</text>
+  
+  <!-- Mean line -->
+  <line x1="345" y1="75" x2="345" y2="250" stroke="#f39c12" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="345" y="20" text-anchor="middle" fill="#f39c12" font-family="Arial" font-size="14" font-weight="bold">Mean</text>
+  
+  <!-- X-axis -->
+  <line x1="50" y1="250" x2="550" y2="250" stroke="#333333" stroke-width="2"/>
+  <polygon points="550,250 540,245 540,255" fill="#333333"/>
+  
+  <!-- Y-axis -->
+  <line x1="50" y1="250" x2="50" y2="30" stroke="#333333" stroke-width="2"/>
+  <polygon points="50,30 45,40 55,40" fill="#333333"/>
+  
+  <!-- Axis labels -->
+  <text x="560" y="255" fill="#333333" font-family="Arial" font-size="12">Values</text>
+  <text x="30" y="25" fill="#333333" font-family="Arial" font-size="12">Frequency</text>
+  
+  <!-- Distribution type label -->
+  <text x="450" y="270" fill="#666666" font-family="Arial" font-size="11" font-style="italic">Right-skewed Distribution</text>
+  
+  <!-- Legend -->
+  <rect x="80" y="270" width="15" height="3" fill="#e74c3c"/>
+  <text x="100" y="275" fill="#333333" font-family="Arial" font-size="11">Mode (Most Frequent)</text>
+  
+  <rect x="230" y="270" width="15" height="3" fill="#27ae60"/>
+  <text x="250" y="275" fill="#333333" font-family="Arial" font-size="11">Median (Middle)</text>
+  
+  <rect x="350" y="270" width="15" height="3" fill="#f39c12"/>
+  <text x="370" y="275" fill="#333333" font-family="Arial" font-size="11">Mean (Average)</text>
+</svg>
